@@ -1,0 +1,85 @@
+body{
+  background-color: white;
+}
+
+.layout {
+  display: flex;
+  height: 100vh;
+  background-color: #d1f2e3;
+  font-family: Arial, sans-serif;
+}
+
+.componentedos {
+  flex: 1;
+  background-color: #c8f0dc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+.componenteuno {
+  flex: 4;
+  background-color: #aee5ca;
+  margin: 10px;
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.componenteuno > div {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+  align-items: flex-end;
+}
+
+.componentetres {
+  width: 200px;
+  height: 300px;
+  background: #d2f6e4;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.2);
+  text-align: center;
+
+}
+
+.tarjetas-container {
+  height: 80%;
+  padding: 30px;
+  font-weight: bold;
+}
+
+.titulo {
+  background-color: #fff;
+  padding: 15px;
+  border-top: 1px solid #ddd;
+  height: 45%;
+}
+
+.titulo1{
+  width: 200px;
+  height: 55%;
+  background: #d2f6e4;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.titul{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 20%;
+  align-items: flex-end;
+}
+
+.titul h2{
+  margin: 0;
+}
+
